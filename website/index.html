@@ -11,15 +11,20 @@
 <body>
   <nav>
     <above><a href="index.html"><img src="assets/logos/text-logo.png" alt="Whoosh Logo" class="logo"></a></above>
-
-    <menu>
-      <a class="item1">Features</a>
-      <a class="item2">Download</a>
-      <a class="item3">Blog</a>
-      <a class="item4">Log In</a>
-    </menu>
+    <div class="menu-container">
+      <menu>
+        <a>Features</a>
+        <a>Download</a>
+        <a>Support</a>
+        <a>What's New?</a>
+        <form>
+          <input type="text" class="searchBar" placeholder="Search in Whoosh...">
+          <button type="submit" class="searchButton">Search</button>
+        </form>
+      </menu>
+    </div>
   </nav>
-  
+  <div class="container">
   <div id="introduction">
       <!-- <img src="./assets/logos/text-logo.png" class="logoSmall">
       <p>The social media that works everywhere.</p> -->
@@ -27,17 +32,18 @@
       <div class="introTabs">
         <div id="post" class="tabs active">
           <h2>Post <i class="symbol"></i></h2>
-          <p>Let everyone know what you're thinking about! Write a text post up to 1000 characters and start threads about a subject you like.</p>
+          <p>Let everyone know what you're thinking about and start threads about any subject you like, with posts up to 1000 characters.</p>
           <a href="./getWhoosh/"><span class="green">Download Whoosh</span></a>
         </div>
         <div id="share" class="tabs">
           <h2>Share <i class="symbol"></i></h2>
           <p>Share your pics, vids, songs, books, movies, and basically everything that keeps you alive at the moment!</p>
           <a href="./getWhoosh/"><span class="aqua">Download Whoosh</span></a>
+          <img src="./assets/images/share.png">
         </div>
         <div id="connect" class="tabs">
           <h2>Connect <i class="symbol"></i></h2>
-          <p>Whoosh lets you connect with people that have the same taste as yours, matched by the content they share and the posts they make!</p>
+          <p>Connect with people that have the same taste as yours, matched by the content they share and the posts they make!</p>
           <a href="./getWhoosh/"><span class="blue">Download Whoosh</span></a>
         </div>
       </div>
@@ -54,8 +60,21 @@
           <img class="platform" src="./assets/icons/computer.png" alt="Web">
         </div>
       </div> -->
-    </main>
 
+      <div id="whatsnew">
+        <h3>Whoosh Preview</h3>
+        <p>Whoosh is available in preview for Web. Create an account and join the fun!
+          <br><br>
+          All that works: <br>
+            <ul>
+              <li>Profile and Feeds.</li>
+              <li>Posts and Replies.</li>
+              <li>Direct Messages.</li>
+            </ul>
+        </p>
+      </div>
+    </main>
+    </div>
   
     <footer>
       <p style="padding-top: 40px;"><b class="gradient">Whoosh</b> is a project made by © 2026 Attempted Developers.   </p>

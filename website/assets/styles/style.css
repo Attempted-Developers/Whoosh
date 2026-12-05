@@ -50,18 +50,19 @@ body {
     overflow-x: hidden;
 }
 
+nav {
+    background: #333;
+background: linear-gradient(180deg, rgba(51, 51, 51, 1) 0%, rgba(79, 79, 79, 1) 13%, rgba(51, 51, 51, 1) 75%, rgba(51, 51, 51, 1) 100%);
+}
+
 above {
     color: black;
     height: 40px;
     display: flex;
-    border-image: linear-gradient(90deg, rgba(7, 168, 50, 1) 0%,  rgba(43, 194, 83, 1) 23%,  #48caf5 53%, #00BFFF 100%) 1;
-    border-style: solid;
-    border-bottom-width: 3px!important;;
-    border-width: 0px;
-    width: 100%;
+    width: 960px;
     padding: 0px;
-    margin: 0px;
-    background: #333;
+    margin: auto;
+    
 }
 
 above a {
@@ -72,15 +73,23 @@ above a {
     font-size: 14px;
 }
 
-menu {
+.menu-container {
     background: #eee;
     box-shadow: inset 1px 2px rgba(0, 0, 0, 0.1);
-    width: 100%;
+    border-image: linear-gradient(90deg, rgba(7, 168, 50, 1) 0%,  rgba(43, 194, 83, 1) 23%,  #48caf5 53%, #00BFFF 100%) 1;
+    border-style: solid;
+    border-top-width: 3px!important;;
+    border-width: 0px;
+}
+
+menu {
+    width: 960px;
     height: 35px;
     display: flex;
     align-items: center;
     position: relative;
-    margin: 0px;
+    margin: 0px auto;
+    position: relative;
 }
 
 menu a {
@@ -106,6 +115,46 @@ menu a:first-child:hover {
 
 menu a:last-child:hover {
     background: #00BFFF!important;;
+}
+
+menu form {
+    display: flex;
+    margin: 0;
+    position: absolute;
+    right: 20px;
+}
+
+.searchBar {
+    align-self: center;
+    margin-right: 10px;
+    box-shadow: inset 0px 2px 3px rgba(0, 0, 0, 0.1);
+    background: #ddd;
+    border: none;
+    border-radius: 2px;
+    height: 25px;
+    padding: 0px 8px;
+}
+
+.searchButton {
+    background: #b3ecff;
+    background: linear-gradient(180deg, rgba(179, 236, 255, 1) 0%, rgba(133, 224, 255, 1) 25%, rgba(0, 191, 255, 1) 75%, rgba(0, 191, 255, 1) 100%);
+    padding: 0px 8px;
+    color: white;
+    text-shadow: 0px 3px 2px rgba(0, 0, 0, 0.2);
+    border-radius: 4px;
+    border: transparent;
+    border-bottom: 2px solid rgba(0, 0, 0, 0.2);
+    text-decoration: none;
+    height: 25px;
+}
+
+.searchButton span {
+    padding: 0px 3px;
+}
+
+.container {
+    width: 960px;
+    margin: auto;
 }
 
 .logo {
@@ -190,14 +239,14 @@ footer p {
     margin: 0;
     font-weight: normal;
     letter-spacing: -2px;
-    text-shadow: 0px 3px 2px rgba(0, 0, 0, 0.2);
+    text-shadow: 0px 1px 2px rgba(0, 0, 0, 0.1);
 }
 
 .tabs p {
     text-align: justify;
     margin-bottom: 10px;
     padding: 20px;
-    width: 300px;
+    width: 340px;
     /* color: white; */
     text-shadow: 0px 3px 2px rgba(0, 0, 0, 0.2);
     font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
@@ -280,4 +329,41 @@ a {
     width: 100px;
     height: 100px;
     user-select: none;
+}
+
+#whatsnew {
+    padding: 20px;
+    font-family: Arial;
+}
+
+#whatsnew h3 {
+    font-size: 25px;
+    padding-bottom: 2px;
+    border-bottom: #333 2px solid;
+    font-family: 'ArialRoundedBold';
+    letter-spacing: -2px;
+    font-weight: normal;
+}
+
+.tabs img {
+    position: absolute;
+    right: 0px;
+    top: 0px;
+}
+
+.tabs {
+    background: #eee;
+    box-shadow: inset 0px -2px 2px rgba(0, 0, 0, 0.1);
+}
+
+#post h2 {
+    color: rgba(7, 168, 50, 1);
+}
+
+#share h2 {
+    color: rgba(10, 200, 175, 1)
+}
+
+#connect h2 {
+    color: rgba(0, 191, 255, 1);
 }
