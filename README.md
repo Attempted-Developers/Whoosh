@@ -29,7 +29,7 @@ If you wish to know more about **Whoosh** visit [the website](https://whoosh.net
 Whoosh is our first project, and we know little about coding apps, so this is actually a bit of a challenge for us. We're also a group of 2 people, so we'd like to have people who have a bit of experience on coding and developing to help us reach our goal and join the project!
 
 Please contact us on Discord:
-- **@geobit64** (astrxbe)
+- **@astrxbe**
 - **@arkix72**  (IAteSomebodysHouse)
 
 ## Credits
