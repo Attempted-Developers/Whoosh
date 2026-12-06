@@ -10,13 +10,38 @@
 
 <body>
   <nav>
-    <above><a href="index.html"><img src="assets/logos/text-logo.png" alt="Whoosh Logo" class="logo"></a></above>
+    <above>
+      <a href="index.html">
+        <img src="assets/logos/text-logo.png" alt="Whoosh Logo" class="logo">
+      </a>
+
+      <sub>
+        <a class="logInClickme">Log In</a>
+      </sub>
+      <div id="logInPopup">
+        <form id="logIn">
+          <label for="username">Username</label>
+          <input type="text" name="username" required>
+
+          <label for="password">Password</label>
+          <input type="password" name="password" required>
+
+          <label class="rememberBox">
+            <input type="checkbox" name="remember"> Remember me
+          </label>
+
+          <button type="submit" class="logInButton"><span class="aqua">Log In</span></button>
+        </form>  
+      </div>
+    </above>
+
     <div class="menu-container">
       <menu>
         <a>Features</a>
         <a>Download</a>
         <a>Support</a>
         <a>What's New?</a>
+      
         <form>
           <input type="text" class="searchBar" placeholder="Search in Whoosh...">
           <button type="submit" class="searchButton">Search</button>
@@ -81,6 +106,8 @@
       <p style="padding-bottom: 40px;"><a href="https://github.com/ccxrmo/Whoosh/tree/main">Github</a><a href="mailto:attempteddevelopers@gmail.com">Contact Us</a></p>
     </footer>
 
-    <script>transIntroTabs();</script>
-
+    <script>
+      transIntroTabs();
+      logInPopup();
+    </script>
 </body></html>

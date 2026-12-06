@@ -10,3 +10,19 @@ function transIntroTabs() {
         tabs[current].classList.add('active');
     }, intervalMs);
 }
+
+function logInPopup() {
+    const popup = document.querySelector('#logIn');
+    const button = document.querySelector('.logInClickMe');
+
+    button.addEventListener("click", (event) => {
+        event.stopPropagation();
+        popup.classList.add("is-open");
+    });
+
+    document.addEventListener('click', (event) => {
+        if(popup.classList.contains('is-open') && !popup.contains(event.target)) {
+            popup.classList.remove("is-open");
+        }
+    });
+}

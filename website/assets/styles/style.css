@@ -62,7 +62,7 @@ above {
     width: 960px;
     padding: 0px;
     margin: auto;
-    
+    position: relative;
 }
 
 above a {
@@ -71,6 +71,115 @@ above a {
     padding: 0px 15px;
     text-shadow: 0px 2px rgba(0, 0, 0, 0.2);
     font-size: 14px;
+}
+
+above sub {
+    align-self:last baseline;
+    margin: 5px 0px;
+    position: absolute;
+    right: 0px;
+    font-size: 10px!important;;
+    color: white;
+    display: flex;
+    justify-content: space-between;
+}
+
+above sub a {
+    font-size: 10px;
+}
+
+above sub a:last-of-type {
+    padding-right: 0px;
+}
+
+above sub a:hover {
+    text-decoration: underline;
+    cursor: pointer;
+}
+
+#logIn {
+    position: absolute;
+    background: #333;
+    border-bottom: 2px solid rgba(0, 0, 0, 0.1);
+    border-radius: 4px;
+    display: flex;
+    min-height: 200px;
+    justify-content: space-between;
+    flex-direction: column;
+    z-index: 2;
+    right: -20px;
+    bottom: -260px;
+    padding: 15px;
+    box-shadow: inset 0px 2px 2px rgba(0, 0, 0, 0.1), 0px 2px 8px rgba(0, 0, 0, 0.2);
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity ease 0.4s;
+}
+
+#logIn.is-open {
+    opacity: 1;
+    pointer-events: auto;
+    transition: opacity ease 0.2s;
+}
+
+
+
+#logIn label {
+    color: white;
+    text-shadow: 0px 2px 2px rgba(0, 0, 0, 0.1);
+}
+
+#logIn input {
+    box-shadow: inset 0px 2px 3px rgba(0, 0, 0, 0.1);
+    background: #ddd;
+    border: none;
+    border-radius: 2px;
+    height: 25px;
+    padding: 0px 8px;
+}
+
+.rememberBox {
+    display: flex;
+    align-items: center;
+    font-size: 10px;
+}
+
+.rememberBox input {
+    margin: 4px 5px;
+    margin-left: 0px;
+    width: 10px;
+}
+
+.rememberBox input:hover {
+    cursor: pointer;
+}
+
+#logIn::after {
+    content: " ";
+    position: absolute;
+    bottom: 100%; 
+    left: 82%;
+    transform: rotate(180deg);
+    margin-left: -5px;
+    border-width: 5px;
+    border-style: solid;
+    border-color: black transparent transparent transparent;
+  }
+
+.logInButton span {
+    margin: 0px!important;;
+}
+
+.logInButton {
+    padding: 5px 0px;
+    width: fit-content;
+    background: none;
+    border: none;
+}
+
+.logInButton span:hover {
+    cursor: pointer;
+    text-decoration: underline white;
 }
 
 .menu-container {
@@ -109,11 +218,11 @@ menu a:hover {
     cursor: pointer;
 }
 
-menu a:first-child:hover {
+menu a:first-of-type:hover {
     background: rgba(7, 168, 50, 1)!important;;
 }
 
-menu a:last-child:hover {
+menu a:last-of-type:hover {
     background: #00BFFF!important;;
 }
 
@@ -239,7 +348,7 @@ footer p {
     margin: 0;
     font-weight: normal;
     letter-spacing: -2px;
-    text-shadow: 0px 1px 2px rgba(0, 0, 0, 0.1);
+    text-shadow: 0px 2px 2px rgba(0, 0, 0, 0.2);
 }
 
 .tabs p {
