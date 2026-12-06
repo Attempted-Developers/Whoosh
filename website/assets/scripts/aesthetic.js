@@ -13,7 +13,7 @@ function transIntroTabs() {
 
 function logInPopup() {
     const popup = document.querySelector('#logIn');
-    const button = document.querySelector('.logInClickMe');
+    const button = document.querySelector('.logInClickme');
 
     button.addEventListener("click", (event) => {
         event.stopPropagation();
